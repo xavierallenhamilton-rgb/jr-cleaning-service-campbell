@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JR Cleaning Service | Campbell, CA House Cleaning</title>
+<meta name="description" content="JR Cleaning Service — carpet cleaning, deep cleaning, and move-in/move-out cleaning serving Campbell, CA 95008. Call (650) 773-2415.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #f4ede0;
+    --cream-deep: #ece2d0;
+    --ink: #2c2620;
+    --ink-soft: #55493d;
+    --green: #40593f;
+    --green-deep: #2c3f2b;
+    --amber: #c1873a;
+    --amber-light: #e2b876;
+    --line: #d9cbb3;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'Work Sans', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .display {
+    font-family: 'Fraunces', serif;
+    color: var(--ink);
+    line-height: 1.05;
+  }
+
+  a { color: inherit; }
+
+  img { max-width: 100%; display: block; }
+
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 6vw;
+  }
+
+  /* ---------- Header ---------- */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(244, 237, 224, 0.92);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 6vw;
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+
+  .brand {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 1.35rem;
+    letter-spacing: 0.01em;
+  }
+  .brand span { color: var(--green); }
+
+  .nav-call {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--green);
+    color: var(--cream);
+    font-weight: 600;
+    font-size: 0.92rem;
+    padding: 10px 20px;
+    border-radius: 2px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+  }
+  .nav-call:hover { background: var(--green-deep); }
+
+  /* ---------- Hero (asymmetric) ---------- */
+  .hero {
+    position: relative;
+    padding: 64px 6vw 0;
+    max-width: 1180px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 48px;
+    align-items: center;
+  }
+
+  .hero-copy { padding-bottom: 64px; }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 22px;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: var(--amber);
+    display: inline-block;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.4rem, 4.6vw, 3.6rem);
+    font-weight: 600;
+    margin-bottom: 22px;
+    max-width: 12ch;
+  }
+
+  .hero p {
+    font-size: 1.08rem;
+    color: var(--ink-soft);
+    max-width: 46ch;
+    margin-bottom: 32px;
+  }
+
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--green);
+    color: var(--cream);
+    font-weight: 600;
+    padding: 16px 30px;
+    border-radius: 2px;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  .btn-primary:hover { background: var(--green-deep); transform: translateY(-1px); }
+
+  .btn-secondary {
+    font-weight: 600;
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 2px;
+    font-size: 0.98rem;
+  }
+
+  .hero-media {
+    position: relative;
+    align-self: stretch;
+  }
+
+  .hero-media .frame {
+    position: relative;
+    height: 100%;
+    min-height: 420px;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px -20px rgba(44, 38, 32, 0.35);
+  }
+
+  .hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .hero-media .tag {
+    position: absolute;
+    bottom: -22px;
+    left: -22px;
+    background: var(--cream);
+    border: 1px solid var(--line);
+    padding: 16px 22px;
+    border-radius: 2px;
+    box-shadow: 0 12px 28px -12px rgba(44, 38, 32, 0.25);
+  }
+  .tag .num {
+    font-family: 'Fraunces', serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--amber);
+    display: block;
+    line-height: 1;
+  }
+  .tag .label {
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  /* ---------- Services (editorial numbered list) ---------- */
+  .services {
+    padding: 130px 0 90px;
+    border-top: 1px solid var(--line);
+    margin-top: 90px;
+  }
+
+  .section-head {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: end;
+    margin-bottom: 60px;
+  }
+
+  .section-head h2 {
+    font-size: clamp(1.9rem, 3.4vw, 2.6rem);
+    font-weight: 600;
+  }
+
+  .section-head p {
+    color: var(--ink-soft);
+    max-width: 42ch;
+  }
+
+  .service-list {
+    display: grid;
+    gap: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .service-row {
+    display: grid;
+    grid-template-columns: 90px 1fr 1.2fr;
+    gap: 32px;
+    padding: 38px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: start;
+  }
+
+  .service-row .num {
+    font-family: 'Fraunces', serif;
+    font-size: 1.4rem;
+    color: var(--amber);
+    font-weight: 500;
+  }
+
+  .service-row h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+  }
+
+  .service-row p {
+    color: var(--ink-soft);
+    max-width: 48ch;
+  }
+
+  /* ---------- Deep-clean feature strip ---------- */
+  .feature {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 56px;
+    align-items: center;
+    padding: 100px 0;
+  }
+
+  .feature .frame {
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 24px 48px -18px rgba(44, 38, 32, 0.3);
+  }
+
+  .feature-copy .eyebrow { margin-bottom: 18px; }
+
+  .feature h2 {
+    font-size: clamp(1.8rem, 3vw, 2.3rem);
+    font-weight: 600;
+    margin-bottom: 20px;
+    max-width: 16ch;
+  }
+
+  .feature p {
+    color: var(--ink-soft);
+    max-width: 46ch;
+    margin-bottom: 16px;
+  }
+
+  .feature ul {
+    list-style: none;
+    margin-top: 20px;
+  }
+
+  .feature li {
+    padding-left: 24px;
+    position: relative;
+    margin-bottom: 12px;
+    color: var(--ink-soft);
+  }
+
+  .feature li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 8px;
+    height: 8px;
+    background: var(--green);
+    border-radius: 50%;
+  }
+
+  /* ---------- Hours & area ---------- */
+  .info-strip {
+    background: var(--green-deep);
+    color: var(--cream);
+    padding: 80px 0;
+  }
+
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+
+  .info-card h3 {
+    font-family: 'Fraunces', serif;
+    color: var(--amber-light);
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.85rem;
+  }
+
+  .info-card .big {
+    font-family: 'Fraunces', serif;
+    font-size: 1.3rem;
+    margin-bottom: 6px;
+  }
+
+  .info-card p, .info-card .row {
+    color: #d9d2c0;
+    font-size: 0.98rem;
+  }
+
+  .info-card .row {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(244, 237, 224, 0.15);
+    max-width: 260px;
+  }
+
+  /* ---------- Final CTA ---------- */
+  .final-cta {
+    padding: 110px 0;
+    text-align: center;
+  }
+
+  .final-cta .eyebrow { justify-content: center; }
+  .final-cta .eyebrow::before { display: none; }
+
+  .final-cta h2 {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 600;
+    max-width: 18ch;
+    margin: 0 auto 26px;
+  }
+
+  .final-cta p {
+    color: var(--ink-soft);
+    max-width: 44ch;
+    margin: 0 auto 36px;
+  }
+
+  .phone-big {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    font-weight: 600;
+    color: var(--green);
+    text-decoration: none;
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 36px 0 40px;
+  }
+
+  .footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+  }
+
+  .disclosure {
+    padding: 14px 0 0;
+    font-size: 0.82rem;
+    color: var(--ink-soft);
+    max-width: 70ch;
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 860px) {
+    .hero {
+      grid-template-columns: 1fr;
+      padding-top: 40px;
+    }
+    .hero-media { order: -1; }
+    .hero-media .frame { min-height: 280px; }
+    .hero-media .tag { left: 12px; bottom: -18px; }
+    .hero-copy { padding-bottom: 40px; padding-top: 8px; }
+
+    .section-head { grid-template-columns: 1fr; }
+    .service-row {
+      grid-template-columns: 50px 1fr;
+      grid-template-areas: "num h" "p p";
+      row-gap: 8px;
+    }
+    .service-row .num { grid-area: num; }
+    .service-row h3 { grid-area: h; }
+    .service-row p { grid-area: p; max-width: 100%; }
+
+    .feature { grid-template-columns: 1fr; padding: 60px 0; }
+    .feature .frame img { max-height: 320px; object-fit: cover; }
+
+    .info-grid { grid-template-columns: 1fr; gap: 36px; }
+
+    .services { padding: 70px 0 50px; margin-top: 50px; }
+
+    .final-cta { padding: 70px 0; }
+
+    .footer-inner { flex-direction: column; align-items: flex-start; }
+  }
+
+  @media (max-width: 480px) {
+    .nav-call span.full { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+    <div class="brand">JR <span>Cleaning</span> Service</div>
+    <a class="nav-call" href="tel:+16507732415">
+      <span class="full">Call</span> (650) 773-2415
+    </a>
+  </div>
+</header>
+
+<section class="hero wrap">
+  <div class="hero-copy">
+    <div class="eyebrow">Campbell, CA · 95008 Service Area</div>
+    <h1>A cleaner home, without the guesswork.</h1>
+    <p>JR Cleaning Service handles the deep, detailed work — carpets, move-outs, and full top-to-bottom deep cleans — for homes across Campbell.</p>
+    <div class="cta-row">
+      <a class="btn-primary" href="tel:+16507732415">Call (650) 773-2415</a>
+      <a class="btn-secondary" href="#services">See what we clean</a>
+    </div>
+  </div>
+  <div class="hero-media">
+    <div class="frame">
+      <img src="assets/hero.jpg" alt="Cozy, freshly cleaned living room with fireplace">
+    </div>
+    <div class="tag">
+      <span class="num">3</span>
+      <span class="label">Core Services</span>
+    </div>
+  </div>
+</section>
+
+<section class="services wrap" id="services">
+  <div class="section-head">
+    <h2>Three jobs we do especially well.</h2>
+    <p>Not a general once-over — these are the specific, detailed jobs JR Cleaning Service is built around.</p>
+  </div>
+  <div class="service-list">
+    <div class="service-row">
+      <div class="num">01</div>
+      <h3>Carpet Cleaning</h3>
+      <p>Lift dirt, stains, and odors out of carpets room by room, restoring them without a full replacement.</p>
+    </div>
+    <div class="service-row">
+      <div class="num">02</div>
+      <h3>Deep Cleaning</h3>
+      <p>A thorough, detailed clean beyond the weekly routine — baseboards, fixtures, and corners included.</p>
+    </div>
+    <div class="service-row">
+      <div class="num">03</div>
+      <h3>Move-In / Move-Out Cleaning</h3>
+      <p>Leave a home spotless for its next chapter, or start fresh and settled in a new one.</p>
+    </div>
+  </div>
+</section>
+
+<section class="feature wrap">
+  <div class="frame">
+    <img src="assets/bedroom.jpg" alt="Clean, tidy modern bedroom">
+  </div>
+  <div class="feature-copy">
+    <div class="eyebrow">Deep Cleaning, Done Right</div>
+    <h2>The clean that goes past the surface.</h2>
+    <p>A deep clean from JR Cleaning Service covers the spots a regular tidy-up skips — so every room feels reset, not just wiped down.</p>
+    <ul>
+      <li>Detailed, room-by-room attention</li>
+      <li>Built for move-in, move-out, or a seasonal reset</li>
+      <li>Paired with carpet cleaning for a full-home refresh</li>
+    </ul>
+  </div>
+</section>
+
+<section class="info-strip">
+  <div class="wrap info-grid">
+    <div class="info-card">
+      <h3>Hours</h3>
+      <div class="row"><span>Mon – Sat</span><span>7:30 AM – 8:00 PM</span></div>
+      <div class="row"><span>Sunday</span><span>10:00 AM – 4:00 PM</span></div>
+    </div>
+    <div class="info-card">
+      <h3>Service Area</h3>
+      <div class="big">Campbell, CA</div>
+      <p>95008 and surrounding area</p>
+    </div>
+    <div class="info-card">
+      <h3>Get In Touch</h3>
+      <div class="big">(650) 773-2415</div>
+      <p>Call to schedule a cleaning</p>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta wrap">
+  <div class="eyebrow">Ready When You Are</div>
+  <h2>Let's get your home cleaned right.</h2>
+  <p>Call JR Cleaning Service directly to talk through carpet cleaning, a deep clean, or a move-in/move-out job.</p>
+  <a class="phone-big" href="tel:+16507732415">(650) 773-2415</a>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <span>JR Cleaning Service — Campbell, CA 95008</span>
+      <span>(650) 773-2415</span>
+    </div>
+    <p class="disclosure">This is a free demo site built by Sideline to show JR Cleaning Service what an online presence could look like. Not yet live.</p>
+  </div>
+</footer>
+
+</body>
+</html>
